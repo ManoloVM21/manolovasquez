@@ -3,87 +3,91 @@ layout: Manolo VM CV
 title: Manolo Vasquez's CV
 ---
 # Manolo Vasquez
-BS Data Science student.
+Junior in Data Science (B.S.) with a Statistics minor, BYU-Idaho. Graduating May 2028.
 
 <div id="webaddress">
-<a href="alexander.21.01.2004@gmail.com">alexander.21.01.2004@gmail.com</a>
+<a href="mailto:alexander.21.01.2004@gmail.com">alexander.21.01.2004@gmail.com</a>
 | <a href="https://www.linkedin.com/in/manolo-vasquez-mendoza/">My LinkedIn page</a>
 </div>
 
 
-## Currently
+## Summary
 
-I am a motivated Data Science student with hands-on experience in Python, SQL, Excel, and Tableau. Skilled in data cleaning, visualization, and basic machine learning techniques. Passionate about uncovering insights from data and communicating findings clearly to drive informed decisions. Eager to apply analytical and problem-solving skills in real-world projects
+Data Science student and working Data Analyst at BYU-Idaho's Institutional Data & Analysis Services (IDAS). I build Power BI dashboards and SQL pipelines for enrollment and academic analytics, and I train and validate machine learning models in Python. Fluent in English and Spanish. Looking for a 2027 Data Science / Analytics internship with a business focus.
 
-### Specialized in
+### Skills
 
--Data cleaning
--Data Analysis
--Data visualization
--Python
--SQL
--Maxchine Learning
-
+- **Programming and data:** Python, SQL, DAX, Excel
+- **BI and visualization:** Power BI, Tableau
+- **Machine learning:** scikit-learn, XGBoost, CNNs, GRU sequence models, feature engineering, validation (data leakage, distribution shift)
+- **Languages:** English, Spanish
 
 
 ## Education
 
-`2025 - Now`
-__Brigham Young University - Idaho.__
-- Bachelor of Science in Data Science
+`2025 - Present`
+__Brigham Young University - Idaho__
+- B.S. in Data Science, minor in Statistics. GPA 3.97. Expected graduation: May 2028
 
-`2024-2025`
+`2024 - 2025`
 __BYU Pathway Worldwide__
-- Cerfiticate in Web and Computer Programming
-
-
-## Certifications
-
-`2025`
-Web and Computer Programming, Brigham Young University - Idaho
-
+- Certificate in Web and Computer Programming
 
 
 ## Work Experience
 
+`Data Analyst`
+__Institutional Data & Analysis Services (IDAS), BYU-Idaho__ Present
+Rexburg, Idaho
 
+- Built 25+ reports used by the university's general leaders.
+- Developed dashboards and SQL pipelines for enrollment and academic analytics.
+- Presented to the university president an analysis of which high schools were most effective to visit for student recruiting.
+
+`Data Science Lab Tutor`
+__BYU-Idaho__ Present
+Rexburg, Idaho
+
+- Tutor students in the Data Science Lab.
+- Earlier at BYU-Idaho: Teaching Assistant for Data Science Programming and VP of Communications of the BYUI Data Science Society.
 
 `Teacher / Trainer`
 __Missionary Training Center__ sept. 2024 - mar. 2025
 Lima, Perú
 
--Supervised , teach and counsel new young missionaries, improving missionary’s skills by 20% each week using evaluations data with Tableau.
-
--Using Excel and Tableau, identifying key skill gaps. Developed and delivered targeted instruction to address those gaps, resulting in measurable improvements in individual progress and overall group effectiveness.
-
+- Trained and coached new missionaries, improving their skills by 20% each week, tracked with evaluation data in Tableau.
+- Used Excel and Tableau to find skill gaps and built targeted instruction to close them.
 
 `Full-Time Missionary`
-__La Iglesia de Jesucristo de los Santos de los Ultimos Dias__  abr. 2022 - may. 2024
-Cusco, Cusco, Perú
+__La Iglesia de Jesucristo de los Santos de los Ultimos Dias__ abr. 2022 - may. 2024
+Cusco, Perú
 
--Led small and medium-sized groups and delivered training on teaching skills and doctrinal understanding, achieving a 20% improvement in performance
-
--Conducted research and tracked performance data to identify key trends and improvement opportunities, providing actionable insights for decision-making
-
--Strengthened communication and leadership skills through collaboration, team coordination, and public presentations, enhancing group engagement and performance.
-
--Trained more than 30 volunteers in prospecting, networking, communication, and leadership, who went on to become leaders in organization
-
--Develop efficient communication skills, speaking to over 100 visitors per day
-
--Used diverse selling methods such as Public Contacting, Social Media and Door knocking which increased the monthly new-membership.
-
+- Led small and medium-sized groups and trained them in teaching skills, achieving a 20% improvement in performance.
+- Tracked performance data to identify trends and opportunities, and reported actionable insights for decision-making.
+- Trained more than 30 volunteers in communication, networking, and leadership; many became leaders in the organization.
 
 `Product Analyst`
 __Importadora MMASH SAC__ abr. 2021 - abr. 2022
 Lima, Perú
 
--Executed in-depth market research and validated supplier information, enhancing sourcing accuracy and supporting data-driven purchasing decisions that improved cost and earning efficiency by 10%
-
--Optimized Excel-based pricing and product databases and conducted in-depth competitive analysis, driving data-informed decisions that cut costs and production time by 8%.
-
+- Ran market research and validated supplier information, improving cost and earnings efficiency by 10%.
+- Optimized Excel pricing and product databases and ran competitive analysis, cutting costs and production time by 8%.
 
 
-<!-- ### Footer
+## Projects
 
-Last updated: May 2013 -->
+`2026`
+__Management system for Importadora MMASH__
+- Built a full system (sales, warehouse, workshop, catalog, finance, reports, executive dashboard) in 6 weeks on Azure, using Claude Code and Codex as the development team. I wrote and reviewed the specifications they coded from, and validated every calculation and screen locally.
+- Replaced quoting from Excel screenshots (50+ quotes a month with no cost tracking) with costed quotes, FIFO (PEPS) inventory control, and vehicle-status tracking with workshop photos the customer can see from their phone.
+- Handles 170+ warehouse items and 70+ products for sale; in production with 10+ users since September 2026.
+- Caught a margin-vs-markup pricing error before launch and fixed the formula to price = cost / (1 - target margin).
+
+`Machine Learning`
+- __DC Bike Rentals forecasting:__ XGBoost + GRU ensemble.
+- __Traffic sign classifier:__ EfficientNetB0 CNN over 43 classes, optimized for macro F1.
+- __Housing price model:__ XGBoost with custom feature engineering.
+- __Text generation:__ GRU model trained to write in the style of Jane Austen.
+- __OLIVER:__ personal voice assistant in Python (OpenWakeWord, Whisper, Piper TTS).
+
+More detail on the [Machine Learning](ml.qmd) page.
