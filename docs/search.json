@@ -1,5 +1,25 @@
 [
   {
+    "objectID": "cleansing.html",
+    "href": "cleansing.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Cleansing"
+    ]
+  },
+  {
+    "objectID": "cleansing.html#title-2-header",
+    "href": "cleansing.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Cleansing"
+    ]
+  },
+  {
     "objectID": "story_telling.html",
     "href": "story_telling.html",
     "title": "about me",
@@ -20,13 +40,35 @@
     ]
   },
   {
-    "objectID": "Story_Telling/project2.html",
-    "href": "Story_Telling/project2.html",
+    "objectID": "Story_Telling/project1.html",
+    "href": "Story_Telling/project1.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Story Telling",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project3.html",
+    "href": "Story_Telling/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Competition/project2.html",
+    "href": "Competition/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competitions",
       "Project 2"
     ]
   },
@@ -38,11 +80,11 @@
     "text": "Junior in Data Science (B.S.) with a Statistics minor, BYU-Idaho. Graduating May 2028.\n\nalexander.21.01.2004@gmail.com | My LinkedIn page\n\n\n\nData Science student and working Data Analyst at BYU-Idaho’s Institutional Data & Analysis Services (IDAS). I build Power BI dashboards and SQL pipelines for enrollment and academic analytics, and I train and validate machine learning models in Python. Fluent in English and Spanish. Looking for a 2027 Data Science / Analytics internship with a business focus.\n\n\n\nProgramming and data: Python, SQL, DAX, Excel\nBI and visualization: Power BI, Tableau\nMachine learning: scikit-learn, XGBoost, CNNs, GRU sequence models, feature engineering, validation (data leakage, distribution shift)\nLanguages: English, Spanish\n\n\n\n\n\n2025 - Present Brigham Young University - Idaho - B.S. in Data Science, minor in Statistics. GPA 3.97. Expected graduation: May 2028\n2024 - 2025 BYU Pathway Worldwide - Certificate in Web and Computer Programming\n\n\n\nData Analyst Institutional Data & Analysis Services (IDAS), BYU-Idaho Present Rexburg, Idaho\n\nBuilt 25+ reports used by the university’s general leaders.\nDeveloped dashboards and SQL pipelines for enrollment and academic analytics.\nPresented to the university president an analysis of which high schools were most effective to visit for student recruiting.\n\nData Science Lab Tutor BYU-Idaho Present Rexburg, Idaho\n\nTutor students in the Data Science Lab.\nEarlier at BYU-Idaho: Teaching Assistant for Data Science Programming and VP of Communications of the BYUI Data Science Society.\n\nTeacher / Trainer Missionary Training Center sept. 2024 - mar. 2025 Lima, Perú\n\nTrained and coached new missionaries, improving their skills by 20% each week, tracked with evaluation data in Tableau.\nUsed Excel and Tableau to find skill gaps and built targeted instruction to close them.\n\nFull-Time Missionary La Iglesia de Jesucristo de los Santos de los Ultimos Dias abr. 2022 - may. 2024 Cusco, Perú\n\nLed small and medium-sized groups and trained them in teaching skills, achieving a 20% improvement in performance.\nTracked performance data to identify trends and opportunities, and reported actionable insights for decision-making.\nTrained more than 30 volunteers in communication, networking, and leadership; many became leaders in the organization.\n\nProduct Analyst Importadora MMASH SAC abr. 2021 - abr. 2022 Lima, Perú\n\nRan market research and validated supplier information, improving cost and earnings efficiency by 10%.\nOptimized Excel pricing and product databases and ran competitive analysis, cutting costs and production time by 8%.\n\n\n\n\n2026 Management system for Importadora MMASH - Built a full system (sales, warehouse, workshop, catalog, finance, reports, executive dashboard) in 6 weeks on Azure, using Claude Code and Codex as the development team. I wrote and reviewed the specifications they coded from, and validated every calculation and screen locally. - Replaced quoting from Excel screenshots (50+ quotes a month with no cost tracking) with costed quotes, FIFO (PEPS) inventory control, and vehicle-status tracking with workshop photos the customer can see from their phone. - Handles 170+ warehouse items and 70+ products for sale; in production with 10+ users since September 2026. - Caught a margin-vs-markup pricing error before launch and fixed the formula to price = cost / (1 - target margin).\nMachine Learning - DC Bike Rentals forecasting: XGBoost + GRU ensemble. - Traffic sign classifier: EfficientNetB0 CNN over 43 classes, optimized for macro F1. - Housing price model: XGBoost with custom feature engineering. - Text generation: GRU model trained to write in the style of Jane Austen. - OLIVER: personal voice assistant in Python (OpenWakeWord, Whisper, Piper TTS).\nMore detail on the Machine Learning page."
   },
   {
-    "objectID": "resume.html#currently",
-    "href": "resume.html#currently",
+    "objectID": "resume.html#summary",
+    "href": "resume.html#summary",
     "title": "Manolo Vasquez’s CV",
     "section": "",
-    "text": "I am a motivated Data Science student with hands-on experience in Python, SQL, Excel, and Tableau. Skilled in data cleaning, visualization, and basic machine learning techniques. Passionate about uncovering insights from data and communicating findings clearly to drive informed decisions. Eager to apply analytical and problem-solving skills in real-world projects\n\n\n-Data cleaning -Data Analysis -Data visualization -Python -SQL -Maxchine Learning"
+    "text": "Data Science student and working Data Analyst at BYU-Idaho’s Institutional Data & Analysis Services (IDAS). I build Power BI dashboards and SQL pipelines for enrollment and academic analytics, and I train and validate machine learning models in Python. Fluent in English and Spanish. Looking for a 2027 Data Science / Analytics internship with a business focus.\n\n\n\nProgramming and data: Python, SQL, DAX, Excel\nBI and visualization: Power BI, Tableau\nMachine learning: scikit-learn, XGBoost, CNNs, GRU sequence models, feature engineering, validation (data leakage, distribution shift)\nLanguages: English, Spanish"
   },
   {
     "objectID": "resume.html#education",
@@ -52,13 +94,6 @@
     "text": "2025 - Present Brigham Young University - Idaho - B.S. in Data Science, minor in Statistics. GPA 3.97. Expected graduation: May 2028\n2024 - 2025 BYU Pathway Worldwide - Certificate in Web and Computer Programming"
   },
   {
-    "objectID": "resume.html#certifications",
-    "href": "resume.html#certifications",
-    "title": "Manolo Vasquez’s CV",
-    "section": "",
-    "text": "2025 Web and Computer Programming, Brigham Young University - Idaho"
-  },
-  {
     "objectID": "resume.html#work-experience",
     "href": "resume.html#work-experience",
     "title": "Manolo Vasquez’s CV",
@@ -66,25 +101,43 @@
     "text": "Data Analyst Institutional Data & Analysis Services (IDAS), BYU-Idaho Present Rexburg, Idaho\n\nBuilt 25+ reports used by the university’s general leaders.\nDeveloped dashboards and SQL pipelines for enrollment and academic analytics.\nPresented to the university president an analysis of which high schools were most effective to visit for student recruiting.\n\nData Science Lab Tutor BYU-Idaho Present Rexburg, Idaho\n\nTutor students in the Data Science Lab.\nEarlier at BYU-Idaho: Teaching Assistant for Data Science Programming and VP of Communications of the BYUI Data Science Society.\n\nTeacher / Trainer Missionary Training Center sept. 2024 - mar. 2025 Lima, Perú\n\nTrained and coached new missionaries, improving their skills by 20% each week, tracked with evaluation data in Tableau.\nUsed Excel and Tableau to find skill gaps and built targeted instruction to close them.\n\nFull-Time Missionary La Iglesia de Jesucristo de los Santos de los Ultimos Dias abr. 2022 - may. 2024 Cusco, Perú\n\nLed small and medium-sized groups and trained them in teaching skills, achieving a 20% improvement in performance.\nTracked performance data to identify trends and opportunities, and reported actionable insights for decision-making.\nTrained more than 30 volunteers in communication, networking, and leadership; many became leaders in the organization.\n\nProduct Analyst Importadora MMASH SAC abr. 2021 - abr. 2022 Lima, Perú\n\nRan market research and validated supplier information, improving cost and earnings efficiency by 10%.\nOptimized Excel pricing and product databases and ran competitive analysis, cutting costs and production time by 8%."
   },
   {
-    "objectID": "Machine_Learning/project3.html",
-    "href": "Machine_Learning/project3.html",
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Manolo Vasquez’s CV",
+    "section": "",
+    "text": "2026 Management system for Importadora MMASH - Built a full system (sales, warehouse, workshop, catalog, finance, reports, executive dashboard) in 6 weeks on Azure, using Claude Code and Codex as the development team. I wrote and reviewed the specifications they coded from, and validated every calculation and screen locally. - Replaced quoting from Excel screenshots (50+ quotes a month with no cost tracking) with costed quotes, FIFO (PEPS) inventory control, and vehicle-status tracking with workshop photos the customer can see from their phone. - Handles 170+ warehouse items and 70+ products for sale; in production with 10+ users since September 2026. - Caught a margin-vs-markup pricing error before launch and fixed the formula to price = cost / (1 - target margin).\nMachine Learning - DC Bike Rentals forecasting: XGBoost + GRU ensemble. - Traffic sign classifier: EfficientNetB0 CNN over 43 classes, optimized for macro F1. - Housing price model: XGBoost with custom feature engineering. - Text generation: GRU model trained to write in the style of Jane Austen. - OLIVER: personal voice assistant in Python (OpenWakeWord, Whisper, Piper TTS).\nMore detail on the Machine Learning page."
+  },
+  {
+    "objectID": "Cleansing_Exploration/project1.html",
+    "href": "Cleansing_Exploration/project1.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Machine Learning",
+      "Data Exploration",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Exploration/project3.html",
+    "href": "Cleansing_Exploration/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Exploration",
       "Project 3"
     ]
   },
   {
-    "objectID": "Machine_Learning/project1.html",
-    "href": "Machine_Learning/project1.html",
+    "objectID": "Cleansing_Projects/project2.html",
+    "href": "Cleansing_Projects/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Machine Learning",
-      "Project 1"
+      "Data Cleansing",
+      "Project 2"
     ]
   },
   {
@@ -108,6 +161,48 @@
     ]
   },
   {
+    "objectID": "Machine_Learning/project2.html",
+    "href": "Machine_Learning/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "exploration.html",
+    "href": "exploration.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Exploration"
+    ]
+  },
+  {
+    "objectID": "exploration.html#title-2-header",
+    "href": "exploration.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Exploration"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project2.html",
+    "href": "Full_Stack/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Full Stack",
+      "Project 2"
+    ]
+  },
+  {
     "objectID": "Full_Stack/project1.html",
     "href": "Full_Stack/project1.html",
     "title": "Client Report - [Insert Project Title]",
@@ -119,36 +214,25 @@
     ]
   },
   {
-    "objectID": "competition.html",
-    "href": "competition.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Competitions",
-      "Competition"
-    ]
-  },
-  {
-    "objectID": "competition.html#title-2-header",
-    "href": "competition.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Competitions",
-      "Competition"
-    ]
-  },
-  {
-    "objectID": "Competition/project2.html",
-    "href": "Competition/project2.html",
+    "objectID": "Machine_Learning/project3.html",
+    "href": "Machine_Learning/project3.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Competitions",
-      "Project 2"
+      "Machine Learning",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Machine_Learning/project1.html",
+    "href": "Machine_Learning/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 1"
     ]
   },
   {
@@ -185,67 +269,25 @@
     ]
   },
   {
-    "objectID": "cleansing.html",
-    "href": "cleansing.html",
+    "objectID": "competition.html",
+    "href": "competition.html",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Cleansing"
-    ]
-  },
-  {
-    "objectID": "cleansing.html#title-2-header",
-    "href": "cleansing.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Cleansing"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Exploration/project1.html",
-    "href": "Cleansing_Exploration/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Exploration",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Exploration/project3.html",
-    "href": "Cleansing_Exploration/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Exploration",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project2.html",
-    "href": "Cleansing_Projects/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Competition/project1.html",
-    "href": "Competition/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Competitions",
-      "Project 1"
+      "Competition"
+    ]
+  },
+  {
+    "objectID": "competition.html#title-2-header",
+    "href": "competition.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Competitions",
+      "Competition"
     ]
   },
   {
@@ -260,60 +302,40 @@
     ]
   },
   {
-    "objectID": "exploration.html",
-    "href": "exploration.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "exploration.html#title-2-header",
-    "href": "exploration.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project2.html",
-    "href": "Full_Stack/project2.html",
+    "objectID": "Competition/project1.html",
+    "href": "Competition/project1.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Full Stack",
+      "Competitions",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project2.html",
+    "href": "Story_Telling/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
       "Project 2"
     ]
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "About Me",
+    "title": "Manolo Vasquez Mendoza",
     "section": "",
     "text": "MarkDown Basics"
   },
   {
     "objectID": "index.html#title-2-header",
     "href": "index.html#title-2-header",
-    "title": "About Me",
+    "title": "Manolo Vasquez Mendoza",
     "section": "",
     "text": "MarkDown Basics"
-  },
-  {
-    "objectID": "Machine_Learning/project2.html",
-    "href": "Machine_Learning/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 2"
-    ]
   },
   {
     "objectID": "ml.html",
@@ -334,41 +356,5 @@
     "crumbs": [
       "Machine Learning"
     ]
-  },
-  {
-    "objectID": "Story_Telling/project1.html",
-    "href": "Story_Telling/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project3.html",
-    "href": "Story_Telling/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "resume.html#summary",
-    "href": "resume.html#summary",
-    "title": "Manolo Vasquez’s CV",
-    "section": "",
-    "text": "Data Science student and working Data Analyst at BYU-Idaho’s Institutional Data & Analysis Services (IDAS). I build Power BI dashboards and SQL pipelines for enrollment and academic analytics, and I train and validate machine learning models in Python. Fluent in English and Spanish. Looking for a 2027 Data Science / Analytics internship with a business focus.\n\n\n\nProgramming and data: Python, SQL, DAX, Excel\nBI and visualization: Power BI, Tableau\nMachine learning: scikit-learn, XGBoost, CNNs, GRU sequence models, feature engineering, validation (data leakage, distribution shift)\nLanguages: English, Spanish"
-  },
-  {
-    "objectID": "resume.html#projects",
-    "href": "resume.html#projects",
-    "title": "Manolo Vasquez’s CV",
-    "section": "",
-    "text": "2026 Management system for Importadora MMASH - Built a full system (sales, warehouse, workshop, catalog, finance, reports, executive dashboard) in 6 weeks on Azure, using Claude Code and Codex as the development team. I wrote and reviewed the specifications they coded from, and validated every calculation and screen locally. - Replaced quoting from Excel screenshots (50+ quotes a month with no cost tracking) with costed quotes, FIFO (PEPS) inventory control, and vehicle-status tracking with workshop photos the customer can see from their phone. - Handles 170+ warehouse items and 70+ products for sale; in production with 10+ users since September 2026. - Caught a margin-vs-markup pricing error before launch and fixed the formula to price = cost / (1 - target margin).\nMachine Learning - DC Bike Rentals forecasting: XGBoost + GRU ensemble. - Traffic sign classifier: EfficientNetB0 CNN over 43 classes, optimized for macro F1. - Housing price model: XGBoost with custom feature engineering. - Text generation: GRU model trained to write in the style of Jane Austen. - OLIVER: personal voice assistant in Python (OpenWakeWord, Whisper, Piper TTS).\nMore detail on the Machine Learning page."
   }
 ]
